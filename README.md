@@ -1,105 +1,164 @@
-# The Last Lesson
+<div align="center">
 
-Jogo de plataforma e ação 2D em **Unity**, com ambientação escolar sombria. Atravesse três fases, enfrente inimigos e chefes, colete cristais e lâmpadas e encontre a chave que abre a porta de cada fase.
+<img src="docs/banner.png" alt="The Last Lesson" width="100%">
 
-![Unity](https://img.shields.io/badge/Unity-6000.3.7f1-black?logo=unity)
-![Render Pipeline](https://img.shields.io/badge/URP-17.3.0-blue)
-![Resolução](https://img.shields.io/badge/resolu%C3%A7%C3%A3o-1280x720%20(16%3A9)-green)
+<br>
+
+![Unity](https://img.shields.io/badge/Unity-6000.3.7f1-000000?style=for-the-badge&logo=unity&logoColor=white)
+![URP](https://img.shields.io/badge/URP-17.3.0-1f6feb?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Resolução](https://img.shields.io/badge/1280x720-16%3A9-8b1a1f?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-e8a317?style=for-the-badge)
+
+<h3>Atravesse a escola. Enfrente os chefes. Sobreviva à última lição.</h3>
+
+<p>
+  <a href="#%EF%B8%8F-como-jogar">Como jogar</a> &nbsp;•&nbsp;
+  <a href="#%EF%B8%8F-controles">Controles</a> &nbsp;•&nbsp;
+  <a href="#-inimigos-e-chefes">Chefes</a> &nbsp;•&nbsp;
+  <a href="#%EF%B8%8F-fases">Fases</a> &nbsp;•&nbsp;
+  <a href="#-como-rodar-o-projeto">Instalação</a> &nbsp;•&nbsp;
+  <a href="#%EF%B8%8F-roadmap">Roadmap</a>
+</p>
+
+<img src="docs/gameover.gif" alt="Tela de Game Over animada" width="640">
+
+<sub>A tela de Game Over, com a arte do próprio jogo.</sub>
+
+</div>
+
+<br>
+
+## 🎮 Sobre
+
+**The Last Lesson** é um jogo de **plataforma e ação 2D** feito em Unity, com ambientação escolar sombria. Você atravessa três fases, derrota inimigos e chefes, coleta cristais e lâmpadas e encontra a chave que abre a porta de cada fase.
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>🏃</h3><b>Duplo pulo<br>e dash</b></td>
+    <td align="center" width="25%"><h3>⚔️</h3><b>Combate<br>corpo a corpo</b></td>
+    <td align="center" width="25%"><h3>👹</h3><b>2 chefes<br>com fases</b></td>
+    <td align="center" width="25%"><h3>📱</h3><b>PC e<br>celular</b></td>
+  </tr>
+</table>
 
 ---
 
-## Sumário
-
-- [Como jogar](#como-jogar)
-- [Controles](#controles)
-- [Mecânicas](#mecânicas)
-- [Inimigos e chefes](#inimigos-e-chefes)
-- [Fases](#fases)
-- [Tecnologias](#tecnologias)
-- [Como rodar o projeto](#como-rodar-o-projeto)
-- [Estrutura do projeto](#estrutura-do-projeto)
-- [Resolução e responsividade](#resolução-e-responsividade)
-- [Boas práticas para quem contribui](#boas-práticas-para-quem-contribui)
-- [Roadmap](#roadmap)
-- [Créditos](#créditos)
-
----
-
-## Como jogar
+## 🕹️ Como jogar
 
 1. Na **tela inicial**, toque ou clique em **Jogar**.
-2. Em cada fase, derrote os inimigos, colete **cristais** e **lâmpadas** e pegue a **chave**.
-3. Com a chave em mãos, entre na **porta** para avançar.
+2. Em cada fase, derrote os inimigos, colete **cristais** e **lâmpadas** e pegue a **chave** 🔑.
+3. Com a chave em mãos, entre na **porta** 🚪 para avançar.
 4. Na última fase, derrote o chefe final para ver o encerramento do jogo.
 
-Se a vida acabar, aparece a tela de **Game Over** com o resultado da partida (cristais e lâmpadas coletados) e a opção de reiniciar a fase ou voltar ao menu.
+> [!NOTE]
+> Se a vida acabar, aparece o **Game Over** com o resultado da partida (cristais e lâmpadas coletados) e a opção de reiniciar a fase ou voltar ao menu.
 
-## Controles
+---
+
+## ⌨️ Controles
 
 | Ação | Teclado / Mouse | Gamepad |
-|---|---|---|
-| Mover | `A` / `D` ou setas `←` `→` | Analógico esquerdo |
-| Pular (duplo pulo) | `Espaço` ou `W` | Botão 3 |
-| Atacar | `Ctrl` esquerdo ou clique esquerdo | Botão 0 |
-| Dash | `Shift` esquerdo | Botão 2 |
-| Pausar / Continuar | `Esc` | Botão 1 |
+|:--|:--|:--|
+| **Mover** | <kbd>A</kbd> <kbd>D</kbd> ou <kbd>←</kbd> <kbd>→</kbd> | Analógico esquerdo |
+| **Pular** (duplo pulo) | <kbd>Espaço</kbd> ou <kbd>W</kbd> | Botão 3 |
+| **Atacar** | <kbd>Ctrl</kbd> ou clique esquerdo | Botão 0 |
+| **Dash** | <kbd>Shift</kbd> | Botão 2 |
+| **Pausar / Continuar** | <kbd>Esc</kbd> | Botão 1 |
 
-**Celular:** a versão mobile usa botões na tela (esquerda, direita e pulo). O suporte a ataque, dash e pausa por toque está no [Roadmap](#roadmap).
+> [!NOTE]
+> **Celular:** a versão mobile usa botões na tela (esquerda, direita e pulo). Ataque, dash e pausa por toque estão no [Roadmap](#%EF%B8%8F-roadmap).
 
-## Mecânicas
+---
 
-**Jogador** (valores padrão, ajustáveis no Inspector do `Player`):
+## ⚔️ Mecânicas
+
+<details open>
+<summary><b>🧍 Jogador</b> (valores padrão, ajustáveis no Inspector do <code>Player</code>)</summary>
+
+<br>
 
 | Mecânica | Detalhe |
-|---|---|
-| Movimento | Velocidade 9 |
-| Pulo | Duplo pulo, com *jump buffer* de 0,15 s |
-| Dash | Velocidade 24, duração de 0,16 s, recarga de 0,35 s |
-| Ataque corpo a corpo | Alcance 1,5, dano 1, recarga de 0,5 s |
-| Vida | Suporta 4 golpes (as marcas de **X** aparecem na prancheta do HUD) |
-| Invencibilidade | 1 s após levar dano |
+|:--|:--|
+| 🏃 **Movimento** | Velocidade 9 |
+| ⬆️ **Pulo** | Duplo pulo, com *jump buffer* de 0,15 s |
+| 💨 **Dash** | Velocidade 24, duração de 0,16 s, recarga de 0,35 s |
+| 🗡️ **Ataque** | Alcance 1,5, dano 1, recarga de 0,5 s |
+| ❤️ **Vida** | Suporta 4 golpes (as marcas de **X** aparecem na prancheta do HUD) |
+| 🛡️ **Invencibilidade** | 1 s após levar dano |
 
-**Fases**
-- **Chave e porta:** a saída só abre se o jogador estiver com a chave. Algumas fases também exigem derrotar um inimigo obrigatório.
-- **Coletáveis:** cristais (drop de inimigos e chefes) e lâmpadas, contados no HUD e exibidos nos resultados.
-- **Perigos:** poços de morte (`DeathPit`) e plataformas móveis.
-- **Câmera:** segue o jogador com limites por trecho da fase (Cinemachine e gatilhos de mudança de limite).
+</details>
 
-## Inimigos e chefes
+<details open>
+<summary><b>🗺️ Fases</b></summary>
 
-| Nome | Onde | Comportamento |
-|---|---|---|
-| **Caderno** | Nivel1 | Persegue o jogador quando ele entra no campo de visão e arremessa bolinhas de papel. Tem 3 pontos de vida e solta cristal ao morrer. |
-| **Paulo** (chefe) | Nivel2 | Fase 1: investida em corrida. Fase 2 (ao chegar na metade da vida): ataque de laser. Solta cristal ao morrer. |
-| **Bethoront** (chefe final) | Nivel3 | Ataques de cuspida (projétil) e rabada, com barra de vida na tela e vida bem alta. Ao ser derrotado, toca o vídeo de encerramento. |
+<br>
 
-## Fases
+- 🔑 **Chave e porta:** a saída só abre com a chave. Algumas fases também exigem derrotar um inimigo obrigatório.
+- 💎 **Coletáveis:** cristais (drop de inimigos e chefes) e lâmpadas, contados no HUD e exibidos nos resultados.
+- ☠️ **Perigos:** poços de morte (`DeathPit`) e plataformas móveis.
+- 🎥 **Câmera:** segue o jogador com limites por trecho da fase (Cinemachine e gatilhos de mudança de limite).
+
+</details>
+
+---
+
+## 👹 Inimigos e chefes
+
+| | Nome | Onde | Comportamento |
+|:-:|:--|:-:|:--|
+| 📓 | **Caderno** | Nivel1 | Persegue o jogador quando ele entra no campo de visão e arremessa bolinhas de papel. 3 pontos de vida. Solta cristal ao morrer. |
+| 💥 | **Paulo** <sub>chefe</sub> | Nivel2 | **Fase 1:** investida em corrida.<br>**Fase 2** (na metade da vida): ataque de laser. Solta cristal ao morrer. |
+| 👹 | **Bethoront** <sub>chefe final</sub> | Nivel3 | Ataques de cuspida (projétil) e rabada, com barra de vida na tela e vida bem alta. Ao ser derrotado, toca o vídeo de encerramento. |
+
+---
+
+## 🗺️ Fases
+
+```mermaid
+flowchart LR
+    A(["🏠 Tela Inicial"]) --> B["📓 Nível 1<br/>Cadernos"]
+    B -->|"🔑 chave + porta"| C["💥 Nível 2<br/>Chefe Paulo"]
+    C -->|"🔑 chave + porta"| D["👹 Nível 3<br/>Chefe Bethoront"]
+    D -->|"vitória"| E(["🎬 Encerramento"])
+    E --> A
+    B -.->|"vida zerada"| G["💀 Game Over"]
+    C -.->|"vida zerada"| G
+    D -.->|"vida zerada"| G
+    G -.-> A
+```
 
 | Cena | Descrição |
-|---|---|
+|:--|:--|
 | `TelaInicial` | Menu principal |
 | `Nivel1` | Primeira fase, com inimigos Caderno |
 | `Nivel2` | Chefe Paulo e câmera com limites por trecho |
 | `Nivel3` | Chefe final Bethoront e vídeo de encerramento |
 
-Ordem no Build Settings: `TelaInicial` → `Nivel1` → `Nivel2` → `Nivel3`.
+---
 
-## Tecnologias
+## 🧰 Tecnologias
 
-- **Unity 6000.3.7f1** (Unity 6)
-- **Universal Render Pipeline (URP) 17.3.0** com renderer 2D
-- **Cinemachine 2.10.7** (câmera)
-- **Unity UI (uGUI 2.0)** e **TextMeshPro**
-- **Input System 1.18.0** (UI) com o Input Manager clássico (jogabilidade)
-- **Video Player** (vídeo de encerramento)
-- Pacotes 2D: Animation, Sprite, SpriteShape, Tilemap, PSD Importer, Aseprite
+<div align="center">
 
-## Como rodar o projeto
+![Unity](https://img.shields.io/badge/Unity%206-000000?style=flat-square&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![URP 2D](https://img.shields.io/badge/URP%202D-17.3.0-1f6feb?style=flat-square)
+![Cinemachine](https://img.shields.io/badge/Cinemachine-2.10.7-6e40c9?style=flat-square)
+![uGUI](https://img.shields.io/badge/uGUI-2.0-444?style=flat-square)
+![TextMeshPro](https://img.shields.io/badge/TextMeshPro-444?style=flat-square)
+![Input System](https://img.shields.io/badge/Input%20System-1.18.0-0a7e8c?style=flat-square)
+![Video Player](https://img.shields.io/badge/Video%20Player-444?style=flat-square)
 
-**Requisitos**
-- [Unity Hub](https://unity.com/download) com o Editor **6000.3.7f1** instalado (inclua o módulo de build da plataforma desejada, por exemplo Android).
+</div>
 
-**Passos**
+Também usa os pacotes 2D da Unity: Animation, Sprite, SpriteShape, Tilemap, PSD Importer e Aseprite. A jogabilidade lê o Input Manager clássico, e a interface usa o Input System.
+
+---
+
+## 🚀 Como rodar o projeto
+
+**Requisitos:** [Unity Hub](https://unity.com/download) com o Editor **6000.3.7f1** (inclua o módulo da plataforma desejada, por exemplo Android).
 
 ```bash
 git clone https://github.com/<seu-usuario>/The-Last-Leason.git
@@ -107,14 +166,23 @@ git clone https://github.com/<seu-usuario>/The-Last-Leason.git
 
 1. No Unity Hub, clique em **Add > Add project from disk** e selecione a pasta do projeto.
 2. Abra com a versão **6000.3.7f1**. Na primeira abertura a Unity importa os assets e isso pode levar alguns minutos.
-3. Abra a cena `Assets/Scenes/TelaInicial.unity` e clique em **Play**.
+3. Abra `Assets/Scenes/TelaInicial.unity` e clique em **Play** ▶️.
 
-**Gerar um build**
-1. **File > Build Profiles** e confirme as 4 cenas, na ordem da seção [Fases](#fases).
+<details>
+<summary><b>📦 Gerar um build</b></summary>
+
+<br>
+
+1. **File > Build Profiles** e confirme as 4 cenas, na ordem: `TelaInicial` → `Nivel1` → `Nivel2` → `Nivel3`.
 2. Escolha a plataforma (Windows, Android, iOS ou WebGL) e clique em **Build**.
 3. Para celular, a orientação já está restrita a **paisagem (landscape)**.
 
-## Estrutura do projeto
+</details>
+
+<details>
+<summary><b>📁 Estrutura do projeto</b></summary>
+
+<br>
 
 ```
 Assets/
@@ -133,24 +201,37 @@ Assets/
 └── _Recovery/         Backups automáticos da Unity (pode ser ignorada)
 ```
 
-## Resolução e responsividade
+</details>
+
+---
+
+## 📱 Resolução e responsividade
 
 O jogo é desenhado em **1280x720 (16:9)** e se adapta a qualquer tela:
 
-- **Câmera:** o script `CameraAspectFitter` roda sozinho em todas as cenas e mantém a área do jogo em 16:9, com barras pretas nas sobras (laterais ou em cima e embaixo).
-- **Interface:** todos os Canvas usam *Scale With Screen Size*, referência **1280x720** e modo **Expand**. A UI usa a mesma escala da área do jogo e nunca é cortada.
-- **Janela:** redimensionável no PC. No celular, apenas paisagem.
+| | |
+|:--|:--|
+| 🎥 **Câmera** | O script `CameraAspectFitter` roda sozinho em todas as cenas e mantém a área do jogo em 16:9, com barras pretas nas sobras (laterais ou em cima e embaixo). |
+| 🖼️ **Interface** | Todos os Canvas usam *Scale With Screen Size*, referência **1280x720** e modo **Expand**. A UI usa a mesma escala da área do jogo e nunca é cortada. |
+| 🪟 **Janela** | Redimensionável no PC. No celular, apenas paisagem. |
 
-## Boas práticas para quem contribui
+<details>
+<summary><b>🤝 Boas práticas para quem contribui</b></summary>
 
-- **Novos Canvas:** use referência 1280x720 e modo Expand. Ancore os elementos ao centro, não use *stretch* em HUDs.
-- **Tamanho de botões no celular:** mantenha alvos de toque com pelo menos **80 a 100 unidades** do Canvas (cerca de 7 a 9 mm em um celular de 6,5").
+<br>
+
+- **Novos Canvas:** use referência 1280x720 e modo Expand. Ancore os elementos ao centro e evite *stretch* em HUDs.
+- **Botões no celular:** mantenha alvos de toque com pelo menos **80 a 100 unidades** do Canvas (cerca de 7 a 9 mm em um celular de 6,5").
 - **Texturas e sprite sheets:** mantenha a maior dimensão em **4096 px ou menos** e use compressão (ASTC no Android e iOS). Sheets maiores falham em parte dos aparelhos Android e aparecem como retângulo branco.
 - **Rigidbody2D do jogador e de objetos móveis:** deixe *Interpolate* ligado, para evitar tremida em telas de 90 e 120 Hz.
 - **Nomes de cena:** use exatamente `TelaInicial`, `Nivel1`, `Nivel2` e `Nivel3`, respeitando maiúsculas e minúsculas.
 - **`Assets/_Recovery/`:** é gerada pela Unity e não deve ser versionada.
 
-## Roadmap
+</details>
+
+---
+
+## 🛣️ Roadmap
 
 - [ ] Controles touch completos: ataque, dash e botão de pausa
 - [ ] Botões de interface maiores no celular
@@ -158,10 +239,18 @@ O jogo é desenhado em **1280x720 (16:9)** e se adapta a qualquer tela:
 - [ ] `AspectRatioFitter` no vídeo de encerramento
 - [ ] Revisar limites de câmera (`LimiteCameraX` e Confiner do Cinemachine)
 
-## Créditos
+---
+
+## 💬 Créditos
 
 <!-- Preencha: autores/equipe, arte, música e efeitos sonoros, bibliotecas de terceiros. -->
 
-## Licença
+## 📄 Licença
 
 <!-- Preencha: tipo de licença do projeto. -->
+
+<br>
+
+<div align="center">
+  <sub>Feito com Unity 🎮 e muito giz na lousa.</sub>
+</div>
